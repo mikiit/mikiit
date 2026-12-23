@@ -13,7 +13,7 @@ Web developer from Belgrade, Serbia. I run **[WizFlow](https://wizflowdev.com)**
 - **[SOX](https://sox-planner.netlify.app)**: a Kanban task app modeled on Microsoft Planner (React, Vite, Supabase), work in progress ([case study](https://wizflowdev.com/portfolio/sox/))
 - **[Arena Apartmani](https://www.arenaapartmani.com/)**: a Webflow redesign for an apartment rental business in Novi Sad ([case study](https://wizflowdev.com/portfolio/arena-apartmani/))
 - **[zdravosutra.shop](https://zdravosutra.shop)**: an online shop I built for a client ([case study](https://wizflowdev.com/portfolio/zdravosutra/))
-- **[Trainday](https://trainday.app/en)**: in development ([case study](https://wizflowdev.com/portfolio/trainday/))
+- **[Trainday](https://trainday.app/en)**: a booking app for personal trainers, with sessions, memberships and payments in one place (Next.js, Supabase), work in progress ([case study](https://wizflowdev.com/portfolio/trainday/))
 
 ## Tech
 `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Supabase` `PostgreSQL` `Webflow` `WordPress` `Git` `Netlify` `Astro`
