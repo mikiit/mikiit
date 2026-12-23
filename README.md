@@ -9,11 +9,11 @@ Web developer from Belgrade, Serbia. I run **[WizFlow](https://wizflowdev.com)**
 - I use **Claude Code** daily to build faster, and I review and test everything it writes
 
 ## Things I've built
-- **Dinero**: an expense tracking progressive web app, built from idea to finished product
-- **SOX**: a Kanban task app modeled on Microsoft Planner (React, Vite, Supabase), work in progress
-- **Arena Apartmani**: a Webflow redesign for an apartment rental business in Novi Sad
-- **zdravosutra.shop**: an online shop I built for a client
-- **Trainday**: in development
+- **[Dinero](https://dinero-coral.vercel.app)**: an expense tracking progressive web app, built from idea to finished product ([code](https://github.com/mikiit/dinero) · [case study](https://wizflowdev.com/portfolio/dinero/))
+- **[SOX](https://sox-planner.netlify.app)**: a Kanban task app modeled on Microsoft Planner (React, Vite, Supabase), work in progress ([case study](https://wizflowdev.com/portfolio/sox/))
+- **[Arena Apartmani](https://www.arenaapartmani.com/)**: a Webflow redesign for an apartment rental business in Novi Sad ([case study](https://wizflowdev.com/portfolio/arena-apartmani/))
+- **[zdravosutra.shop](https://zdravosutra.shop)**: an online shop I built for a client ([case study](https://wizflowdev.com/portfolio/zdravosutra/))
+- **[Trainday](https://trainday.app/en)**: in development ([case study](https://wizflowdev.com/portfolio/trainday/))
 
 ## Tech
 `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Supabase` `PostgreSQL` `Webflow` `WordPress` `Git` `Netlify` `Astro`
